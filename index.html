@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Todo List</h1>
+
+      <div class="input-row">
+        <input type="text" id="taskInput" placeholder="Add a todo ..." />
+        <input type="date" id="dateInput" />
+        <button class="btn-add" id="btnAdd">+</button>
+      </div>
+      <div class="error-msg" id="errorMsg"></div>
+
+      <div class="filter-row">
+        <div class="filter-group">
+          <button class="btn-filter active" data-filter="all">All</button>
+          <button class="btn-filter" data-filter="pending">Pending</button>
+          <button class="btn-filter" data-filter="done">Done</button>
+        </div>
+        <button class="btn-delete-all" id="btnDeleteAll">Delete All</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Due Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="taskBody">
+            <tr class="empty-row"><td colspan="4">No task found</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
